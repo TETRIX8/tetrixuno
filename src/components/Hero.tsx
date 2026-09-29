@@ -45,7 +45,7 @@ export default function Hero() {
     };
   }, [reduced]);
 
-  const name = useScramble("ЕВЛОВ", mounted, 34);
+  const name = useScramble("ЕВЛОЕВ", mounted, 34);
   const name2 = useScramble("АБДУЛ-КАДЫР", mounted, 30);
 
   return (
@@ -84,7 +84,7 @@ export default function Hero() {
           <h1 className="font-display font-black leading-[0.95] tracking-tight">
             <span className="glitch-wrap block text-[11vw] sm:text-6xl xl:text-7xl text-mist" data-text={name} data-on={mounted}>
               <span className="hidden sm:inline">{name}</span>
-              <span className="sm:hidden">ЕВЛОВ</span>
+              <span className="sm:hidden">ЕВЛОЕВ</span>
             </span>
             <span
               className={`glitch-wrap block text-[9vw] sm:text-5xl xl:text-6xl ${
